@@ -942,3 +942,214 @@ body {
   margin-top: 10px;
   text-shadow: 0 0 12px rgba(216, 180, 254, 0.65);
 }
+
+/* =================================
+   THE PINK BLOSSOM GARDEN
+   Made with love for my elder sister
+================================= */
+
+:root {
+    --primary-red: #ec4899;
+    --bright-rose: #f9a8d4;
+    --deep-ruby: #be185d;
+    --dark-crimson: #831843;
+    --glow-red: rgba(236, 72, 153, 0.8);
+    --gold-accent: #fff1f2;
+}
+
+/* DREAMY PINK BACKGROUND */
+body {
+    background: radial-gradient(
+        circle at 50% 40%,
+        #831843 0%,
+        #500d35 48%,
+        #24051c 100%
+    );
+}
+
+/* PINK AMBIENT GLOW */
+.romantic-overlay {
+    background: radial-gradient(
+        circle at 50% 50%,
+        rgba(249, 168, 212, 0.25),
+        transparent 70%
+    );
+}
+
+/* MAIN TITLE */
+.romantic-title {
+    background: linear-gradient(
+        135deg,
+        #ffffff 0%,
+        #fce7f3 45%,
+        #ec4899 100%
+    );
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    text-shadow: 0 0 20px rgba(249, 168, 212, 0.55);
+}
+
+.romantic-subtitle {
+    color: #f9a8d4;
+    text-shadow: 0 0 12px rgba(249, 168, 212, 0.6);
+}
+
+/* PINK FLOWER PETALS */
+.flower-petal {
+    background-color: #ec4899;
+    background-image: linear-gradient(
+        135deg,
+        #fce7f3 0%,
+        #f9a8d4 40%,
+        #db2777 100%
+    );
+    box-shadow:
+        inset 0 0 10cqi rgba(255,255,255,.5),
+        0 0 18cqi rgba(236,72,153,.7);
+}
+
+/* FLOWER CENTER */
+.flower-circle {
+    background: radial-gradient(
+        circle,
+        #fff1f2 0%,
+        #f9a8d4 55%,
+        #be185d 100%
+    );
+    box-shadow:
+        inset 0 -3cqi 5cqi rgba(190,24,93,.3),
+        0 0 20cqi #f9a8d4;
+}
+
+/* PINK GLOWING PARTICLES */
+.flower-light:nth-child(odd) {
+    background-color: #fff1f2;
+    filter: blur(1.5cqi) drop-shadow(0 0 8cqi #f9a8d4);
+}
+
+.flower-light:nth-child(even) {
+    background-color: #ec4899;
+    filter: blur(1.5cqi) drop-shadow(0 0 8cqi #fbcfe8);
+}
+
+/* GREEN STEMS AND LEAVES */
+.flower-stem {
+    background-image:
+        linear-gradient(
+            to left,
+            rgba(0,0,0,.3),
+            transparent,
+            rgba(22,101,52,.3)
+        ),
+        linear-gradient(
+            to top,
+            transparent 10%,
+            #245c39,
+            #62a66c
+        );
+}
+
+/* GLASS BUTTONS */
+.glass-btn {
+    background: rgba(80, 13, 53, .78);
+    border-color: rgba(249, 168, 212, .5);
+    color: #fff1f7;
+    box-shadow: 0 4px 15px rgba(0,0,0,.35);
+}
+
+.glass-btn:hover {
+    background: rgba(236, 72, 153, .4);
+    border-color: #fce7f3;
+    box-shadow: 0 8px 25px rgba(236,72,153,.4);
+}
+
+/* LETTER MODAL */
+.modal-overlay {
+    background: rgba(36, 5, 28, .78);
+}
+
+.glass-modal {
+    background: linear-gradient(
+        135deg,
+        rgba(131,24,67,.96),
+        rgba(36,5,28,.98)
+    );
+    border-color: rgba(249,168,212,.55);
+    box-shadow: 0 20px 50px rgba(0,0,0,.5),
+                0 0 30px rgba(236,72,153,.3);
+}
+
+.modal-title {
+    color: #fce7f3;
+}
+
+.modal-text {
+    color: #fff1f7;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 1rem;
+    white-space: pre-line;
+}
+
+.modal-heart,
+.close-btn {
+    color: #f9a8d4;
+}
+
+.close-btn:hover {
+    color: #ffffff;
+}
+
+/* PINK ACTION BUTTON */
+.romantic-action-btn {
+    background: linear-gradient(
+        135deg,
+        #ec4899,
+        #be185d
+    );
+    box-shadow: 0 4px 15px rgba(236,72,153,.4);
+}
+
+.romantic-action-btn:hover {
+    box-shadow: 0 6px 20px rgba(236,72,153,.65);
+}
+
+
+/* DREAMY PINK BUTTERFLIES */
+.butterfly {
+    filter:
+        sepia(0.25)
+        saturate(1.5)
+        hue-rotate(295deg)
+        brightness(1.15)
+        drop-shadow(0 0 6px #fce7f3)
+        drop-shadow(0 0 14px #f9a8d4)
+        drop-shadow(0 0 22px rgba(236, 72, 153, 0.65));
+}
+
+/* SOFT PINK BUTTERFLY GLOW */
+.butterfly::before,
+.butterfly::after {
+    filter:
+        drop-shadow(0 0 8px #fbcfe8)
+        drop-shadow(0 0 15px #ec4899);
+}
+
+/* JAPANESE MESSAGE */
+.japanese-line {
+    color: #fbcfe8;
+    text-shadow: 0 0 12px rgba(249,168,212,.7);
+}
+
+/* MOBILE OPTIMIZATION */
+@media (max-width: 768px) {
+    .romantic-title {
+        background: linear-gradient(
+            135deg,
+            #ffffff,
+            #fce7f3 45%,
+            #ec4899
+        );
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+    }
+}
